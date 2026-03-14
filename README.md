@@ -1,4 +1,4 @@
-# 🚀 CP Tracker – Competitive Programming Dashboard
+# 🚀 CpWallah – Competitive Programming Dashboard
 
 A **full-stack Competitive Programming tracker dashboard** built using the **MERN stack** that aggregates data from multiple coding platforms and visualizes a user's problem-solving progress.
 
